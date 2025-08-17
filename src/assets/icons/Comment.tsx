@@ -1,0 +1,17 @@
+import React from 'react';
+import Svg, { Path } from 'react-native-svg';
+
+interface IconProps {
+	color: string;
+	size: number;
+}
+
+const Comment = ({ color, size, ...props }: IconProps) => {
+	return (
+		<Svg viewBox="0 0 448 448" fill={color} width={size} height={size} {...props}>
+			<Path d="M448 224c0 88.5-100.25 160-224 160-12.25 0-24.5-.75-36.25-2-32.75 29-71.75 49.5-115 60.5-9 2.5-18.75 4.25-28.5 5.5-5.5.5-10.75-3.5-12-9.5v-.25c-1.25-6.25 3-10 6.75-14.5C54.75 406 72.75 391 84.5 349.25 33 320 0 274.75 0 224 0 135.75 100.25 64 224 64s224 71.5 224 160z" />
+		</Svg>
+	);
+};
+
+export default Comment;
